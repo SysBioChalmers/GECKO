@@ -6,6 +6,8 @@
 [![MATLAB File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://se.mathworks.com/matlabcentral/fileexchange/125960-gecko-toolbox)
 
 
+> **GECKO 3 is superseded by GECKO 4 and receives no further updates.** GECKO 4 is available at [CompMetEng/GECKO](https://github.com/CompMetEng/GECKO), and its documentation, including installation instructions, is at [gecko-docs.readthedocs.io](https://gecko-docs.readthedocs.io/en/latest/). GECKO 4 requires [RAVEN 3](https://github.com/CompMetEng/RAVEN), see [raven-docs.readthedocs.io](https://raven-docs.readthedocs.io/en/latest/). [Remove GECKO 3](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#uninstall) and RAVEN 2 before installing the new versions.
+
 ## About GECKO 3
 
 The **GECKO** toolbox enhances a **G**enome-scale model to account for **E**nzyme **C**onstraints, using **K**inetics and **O**mics. The resulting enzyme-constrained model (**ecModel**) can be used to perform simulations where enzyme allocation is either drawn from a total protein pool, or constrained by measured protein levels from proteomics data.
