@@ -117,7 +117,7 @@ classdef GECKOInstaller
                     for i=1:3
                         if currVerNum(i)<newVerNum(i)
                             fprintf(', newer version %s is available',newVer)
-                            if ~hasGit
+                            if hasGit
                                 fprintf('\nRun git pull in your favourite git client to update GECKO\n');
                             else
                                 fprintf('\nInstructions on how to upgrade <a href="https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#installation">here</a>\n');
