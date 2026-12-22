@@ -63,12 +63,14 @@ classdef GECKOInstaller
 
         function checkRAVENversion(minmVer)
             wrongVersion = false;
+            isRaven3 = false;
             try
                 [currVer, installType] = checkInstallation('versionOnly');
                 if strcmp(currVer,'develop')
                     printOrange('WARNING: Cannot determine your RAVEN version as it is in a development branch.\n');
                 else                
                     currVerNum = str2double(strsplit(currVer,'.'));
+                    isRaven3 = currVerNum(1) > 2;
                     minmVerNum = str2double(strsplit(minmVer,'.'));
                     if currVerNum(1) ~= minmVerNum(1)
                         wrongVersion = currVerNum(1) < minmVerNum(1);
@@ -84,6 +86,10 @@ classdef GECKOInstaller
                     'Make sure you have installed RAVEN following the instructions available '...
                     '<a href="https://github.com/SysBioChalmers/RAVEN/wiki/Installation#installation-instructions">here</a>, '...
                     'including running ''checkInstallation()''.'])
+            end
+            if isRaven3
+                error(['GECKO 3 does not work with RAVEN %s, it requires RAVEN 2. ' ...
+                    'Install GECKO 4 to use RAVEN 3, or replace RAVEN 3 by RAVEN 2 to keep GECKO 3.'],currVer)
             end
             if wrongVersion
                 switch installType
