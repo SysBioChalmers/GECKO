@@ -1,3 +1,11 @@
+> [!WARNING]
+> ## GECKO 3 is superseded by GECKO 4
+> **GECKO 3 receives no further updates.**
+> - **GECKO 4:** [github.com/CompMetEng/GECKO](https://github.com/CompMetEng/GECKO)
+> - **Documentation and installation:** [gecko-docs.readthedocs.io](https://gecko-docs.readthedocs.io/en/latest/)
+> - GECKO 4 requires **RAVEN 3:** [github.com/CompMetEng/RAVEN](https://github.com/CompMetEng/RAVEN), with documentation at [raven-docs.readthedocs.io](https://raven-docs.readthedocs.io/en/latest/).
+> - [Remove GECKO 3](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#uninstall) and [RAVEN 2](https://github.com/SysBioChalmers/RAVEN/wiki/Installation#uninstall) before installing the new versions.
+
 <img src="./GECKO.png" width="200px">
 
 [![Current release](https://img.shields.io/github/release/SysBioChalmers/GECKO/all.svg)](https://GitHub.com/SysBioChalmers/GECKO/releases/)
@@ -5,8 +13,6 @@
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.7699818.svg)](https://doi.org/10.5281/zenodo.7699818)
 [![MATLAB File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://se.mathworks.com/matlabcentral/fileexchange/125960-gecko-toolbox)
 
-
-> **GECKO 3 is superseded by GECKO 4 and receives no further updates.** GECKO 4 is available at [CompMetEng/GECKO](https://github.com/CompMetEng/GECKO), and its documentation, including installation instructions, is at [gecko-docs.readthedocs.io](https://gecko-docs.readthedocs.io/en/latest/). GECKO 4 requires [RAVEN 3](https://github.com/CompMetEng/RAVEN), see [raven-docs.readthedocs.io](https://raven-docs.readthedocs.io/en/latest/). [Remove GECKO 3](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#uninstall) and RAVEN 2 before installing the new versions.
 
 ## About GECKO 3
 
