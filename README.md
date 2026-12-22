@@ -1,3 +1,11 @@
+> [!WARNING]
+> ## GECKO 3 is superseded by GECKO 4
+> **GECKO 3 receives no further updates.**
+> - **GECKO 4:** [github.com/CompMetEng/GECKO](https://github.com/CompMetEng/GECKO)
+> - **Documentation and installation:** [gecko-docs.readthedocs.io](https://gecko-docs.readthedocs.io/en/latest/)
+> - GECKO 4 requires **RAVEN 3:** [github.com/CompMetEng/RAVEN](https://github.com/CompMetEng/RAVEN), with documentation at [raven-docs.readthedocs.io](https://raven-docs.readthedocs.io/en/latest/).
+> - [Remove GECKO 3](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#uninstall) and [RAVEN 2](https://github.com/SysBioChalmers/RAVEN/wiki/Installation#uninstall) before installing the new versions.
+
 <img src="./GECKO.png" width="200px">
 
 [![Current release](https://img.shields.io/github/release/SysBioChalmers/GECKO/all.svg)](https://GitHub.com/SysBioChalmers/GECKO/releases/)
